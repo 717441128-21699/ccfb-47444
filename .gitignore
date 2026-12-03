@@ -16,3 +16,10 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+public/app.js
+public/app.js.map
+data/*.db
+data/*.db-*
+shots/
+dist/
